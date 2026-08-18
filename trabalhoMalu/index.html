@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super Mundo dos Jogos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <div class="logo">🌈🎮</div>
+      <h1>Super Mundo dos Jogos!</h1>
+      <p>Escolha uma aventura, jogue e divirta-se!</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <p class="intro">⭐ Jogos coloridos, divertidos e interativos para testar sua atenção, memória e rapidez! ⭐</p>
+
+    <section class="games-grid">
+      <article class="game-card">
+        <div class="game-image stars">🌟🚀</div>
+        <h2>Caça às Estrelas</h2>
+        <p>Clique nas estrelas o mais rápido que puder durante 30 segundos e faça muitos pontos!</p>
+        <button class="play-btn" data-game="stars">Jogar agora</button>
+      </article>
+
+      <article class="game-card">
+        <div class="game-image memory">🧠🃏</div>
+        <h2>Memória Mágica</h2>
+        <p>Encontre todos os pares de animais. Use sua memória para completar o desafio!</p>
+        <button class="play-btn" data-game="memory">Jogar agora</button>
+      </article>
+
+      <article class="game-card">
+        <div class="game-image quiz">🦊❓</div>
+        <h2>Quiz dos Animais</h2>
+        <p>Responda perguntas divertidas sobre animais e descubra quantas consegue acertar!</p>
+        <button class="play-btn" data-game="quiz">Jogar agora</button>
+      </article>
+
+      <article class="game-card">
+        <div class="game-image harvest">🍎🐰</div>
+        <h2>Colheita Maluca</h2>
+        <p>Ajude o coelhinho a pegar frutas antes que elas desapareçam!</p>
+        <button class="play-btn" data-game="harvest">Jogar agora</button>
+      </article>
+
+      <article class="game-card">
+        <div class="game-image frog">🐸🌿</div>
+        <h2>Pulo do Sapo</h2>
+        <p>Faça o sapinho pular para desviar das pedras. Quantos obstáculos você consegue evitar?</p>
+        <button class="play-btn" data-game="frog">Jogar agora</button>
+      </article>
+
+      <article class="game-card">
+        <div class="game-image balloons">🎈🎈</div>
+        <h2>Estoure os Balões</h2>
+        <p>Os balões aparecem por toda parte! Clique neles antes que o tempo acabe.</p>
+        <button class="play-btn" data-game="balloons">Jogar agora</button>
+      </article>
+    </section>
+
+    <section class="scoreboard">
+      🏆 Melhor pontuação desta sessão: <strong id="best-score">0</strong>
+    </section>
+  </main>
+
+  <footer>🌟 Divirta-se, aprenda e jogue com responsabilidade! 🌟</footer>
+
+  <div class="modal" id="game-modal">
+    <div class="game-window">
+      <button class="close-btn" id="close-game">×</button>
+      <h2 id="game-title"></h2>
+      <div id="game-content"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
